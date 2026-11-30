@@ -45,10 +45,6 @@ Dentro de la carpeta `Database/` vas a encontrar los scripts listos para ejecuta
 
 * Ejecutá `Database/flow_zapas_db.sql` en MySQL Workbench.
 
-### Opción C — Actualizar una base de datos existente *(sin perder tus datos)*
-
-* Si ya tenías cargada una versión anterior (`v4`–`v7`), ejecutá únicamente `Database/actualizar_bd_existente_v5.sql` para sumar las tasas de interés/cuotas en `TIPO_PAGO` sin borrar tus productos ni ventas.
-
 ## 3. Cómo ejecutar el programa
 
 1. Descomprimí el proyecto y abrí `FlowZapas.sln` en **Visual Studio 2022**.
